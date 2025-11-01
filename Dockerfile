@@ -1,3 +1,6 @@
 #Image to build 
 
-FROM 
+FROM node:22
+
+#goes to workdirectory
+WORKDIR /app

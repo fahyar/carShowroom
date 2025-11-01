@@ -1,5 +1,6 @@
 import React from "react";
 import img_hero from "../../../assets/image/hero.jpg";
+import ButtonPrimary from "../../atoms/ButtonPrimary";
 
 const Hero = () => {
   return (
@@ -19,13 +20,13 @@ const Hero = () => {
             neque accusamus eveniet cumque corrupti.
           </p>
 
-          <div className="flex gap-8">
-            <button className="bg-primary py-1 px-4 rounded-md hover:scale-125 transition duration-150 ease-linearß">
+          <div className="flex gap-4">
+            <ButtonPrimary className="bg-primary hover:scale-120">
               Explore More
-            </button>
-            <button className="border-2 py-1 px-4 rounded-md hover:bg-primary transition duration-200 ease-linearß">
+            </ButtonPrimary>
+            <ButtonPrimary className="border-2  hover:bg-primary ">
               See Cars
-            </button>
+            </ButtonPrimary>
           </div>
         </div>
         {/* Image Section */}

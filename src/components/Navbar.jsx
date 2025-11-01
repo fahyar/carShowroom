@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { AiOutlineClose } from "react-icons/ai";
 import { RiMenuUnfoldFill } from "react-icons/ri";
 import { GiSteeringWheel } from "react-icons/gi";
+import ButtonPrimary from "./atoms/ButtonPrimary";
 
 const Navbar = () => {
   const [menu, setMenu] = useState(false);
@@ -39,9 +40,9 @@ const Navbar = () => {
             className="hover:text-primary transition duration-200 ease-linear">
             Services
           </Link>
-          <button className="hidden lg:flex border-2 border-primary text-lg px-4 rounded-md hover:bg-primary transition duration-200 ease-linear">
+          <ButtonPrimary className="hidden lg:flex border-2 border-primary text-lg hover:bg-primary ">
             Sign In
-          </button>
+          </ButtonPrimary>
         </div>
         <div className="md:hidden flex items-center">
           {menu ? (
@@ -77,9 +78,9 @@ const Navbar = () => {
           </Link>
 
           <div>
-            <button className="border-2 border-primary py-1 px-4 rounded-md">
+            <ButtonPrimary className="border-2 border-primary py-1 px-4 rounded-md hover:bg-primary">
               Sign In
-            </button>
+            </ButtonPrimary>
           </div>
         </div>
       </nav>
