@@ -83,7 +83,7 @@ const News = () => {
       </h1>
 
       <p className="text-center">lorem ipsum dolor sit amet</p>
-      <div className="mt-12 gap-5">
+      <div className="mt-12 gap-5 ">
         <Slider {...settings} className="">
           {newsData.map((item) => (
             <NewsCard key={item.id} img={item.img} desc={item.desc} />

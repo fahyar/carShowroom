@@ -40,7 +40,7 @@ const Navbar = () => {
             className="hover:text-primary transition duration-200 ease-linear">
             Services
           </Link>
-          <ButtonPrimary className="hidden lg:flex border-2 border-primary text-lg hover:bg-primary ">
+          <ButtonPrimary className="hidden lg:flex md:flex border-2 border-primary text-lg hover:bg-primary ">
             Sign In
           </ButtonPrimary>
         </div>

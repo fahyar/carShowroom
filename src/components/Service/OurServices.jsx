@@ -8,16 +8,25 @@ import { MdDesignServices } from "react-icons/md";
 import ServiceCard from "./ServiceCard";
 
 const OurServices = () => {
-  const icon1 = <GiCarWheel className="text-green-500 mx-auto" size={50} />;
+  const icon1 = <GiCarWheel className="text-green-500 mx-auto" size={70} />;
   const icon2 = (
-    <SiGoogleearthengine className="text-green-500 mx-auto" size={50} />
+    <SiGoogleearthengine className="text-green-500 mx-auto" size={70} />
   );
-  const icon3 = <FaCar className="text-green-500 mx-auto" size={50} />;
-  const icon4 = <IoSettings className="text-green-500 mx-auto" size={50} />;
-  const icon5 = <SiCoronaengine className="text-green-500 mx-auto" size={50} />;
+  const icon3 = <FaCar className="text-green-500 mx-auto" size={70} />;
+  const icon4 = <IoSettings className="text-green-500 mx-auto" size={70} />;
+  const icon5 = <SiCoronaengine className="text-green-500 mx-auto" size={70} />;
   const icon6 = (
-    <MdDesignServices className="text-green-500 mx-auto" size={50} />
+    <MdDesignServices className="text-green-500 mx-auto" size={70} />
   );
+
+  const services = [
+    { icon: icon1, title: "Tires & Wheels" },
+    { icon: icon2, title: "Exhaust & System" },
+    { icon: icon6, title: "Cars Maintenances" },
+    { icon: icon4, title: "Brake Repairs" },
+    { icon: icon3, title: "Body Services" },
+    { icon: icon5, title: "Engine Services" },
+  ];
 
   return (
     <section className="container pt-24">
@@ -27,12 +36,9 @@ const OurServices = () => {
         </h1>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-10 gap-5">
-        <ServiceCard icon={icon1} title="Tires & Wheels" />
-        <ServiceCard icon={icon2} title="Exhaust & System" />
-        <ServiceCard icon={icon6} title="Cars Maintenances" />
-        <ServiceCard icon={icon4} title="Brake Repairs" />
-        <ServiceCard icon={icon3} title="Body Services" />
-        <ServiceCard icon={icon5} title="Engine Services" />
+        {services.map((s) => (
+          <ServiceCard key={s.title} icon={s.icon} title={s.title} />
+        ))}
       </div>
     </section>
   );

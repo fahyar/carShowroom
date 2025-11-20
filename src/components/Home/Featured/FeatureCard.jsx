@@ -1,9 +1,10 @@
 import React from "react";
+import BoldCard from "../../atoms/BoldCard";
 
 const FeatureCard = ({ id, img, name, price }) => {
   return (
-    <div
-      className="border-2 border-secondary bg-slate-100 text-black rounded-xl mb-2 cursor-pointer hover:scale-95 hover:bg-slate-200 transition duration ease-linear "
+    <BoldCard
+      className="cursor-pointer hover:scale-95 hover:bg-slate-200 transition duration ease-linear "
       key={id}>
       <div>
         <img src={img} alt="img" className="rounded-t-xl w-full" />
@@ -14,7 +15,7 @@ const FeatureCard = ({ id, img, name, price }) => {
           <h2 className="font-medium text-lg">Starting at ${price}</h2>
         </div>
       </div>
-    </div>
+    </BoldCard>
   );
 };
 

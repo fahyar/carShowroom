@@ -1,11 +1,10 @@
 import React from "react";
 import ButtonPrimary from "../atoms/ButtonPrimary";
+import BoldCard from "../atoms/BoldCard";
 
 const CarsCard = ({ id, img, name, price }) => {
   return (
-    <div
-      className="border-2 border-secondary bg-slate-100 text-black rounded-xl mb-2 cursor-pointer"
-      key={id}>
+    <BoldCard className="cursor-pointer" key={id}>
       <img src={img} alt="img" />
 
       <h1 className="font-bold text-xl pl-5 text-primary">{name}</h1>
@@ -20,7 +19,7 @@ const CarsCard = ({ id, img, name, price }) => {
           Book Now
         </ButtonPrimary>
       </div>
-    </div>
+    </BoldCard>
   );
 };
 

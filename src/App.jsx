@@ -8,8 +8,6 @@ import Services from "./pages/Services";
 import Cars from "./pages/Cars";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <>
       <BrowserRouter>
