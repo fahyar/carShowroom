@@ -4,11 +4,17 @@ import { AiOutlineClose } from "react-icons/ai";
 import { RiMenuUnfoldFill } from "react-icons/ri";
 import { GiSteeringWheel } from "react-icons/gi";
 import ButtonPrimary from "./atoms/ButtonPrimary";
+import Login from "./SignInForm/Login";
 
 const Navbar = () => {
   const [menu, setMenu] = useState(false);
+  const [signInOpen, setSignInOpen] = useState(false);
   const handleChange = () => {
     setMenu(!menu);
+  };
+
+  const handleSignInModal = () => {
+    setSignInOpen(!signInOpen);
   };
 
   return (
@@ -40,7 +46,9 @@ const Navbar = () => {
             className="hover:text-primary transition duration-200 ease-linear">
             Services
           </Link>
-          <ButtonPrimary className="hidden lg:flex md:flex border-2 border-primary text-lg hover:bg-primary ">
+          <ButtonPrimary
+            onClick={handleSignInModal}
+            className="hidden lg:flex md:flex border-2 border-primary text-lg hover:bg-primary ">
             Sign In
           </ButtonPrimary>
         </div>
@@ -51,6 +59,12 @@ const Navbar = () => {
             <RiMenuUnfoldFill size={25} onClick={handleChange} />
           )}
         </div>
+
+        {signInOpen && (
+          <div>
+            <Login />
+          </div>
+        )}
 
         {/* responsive section */}
         <div
